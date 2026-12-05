@@ -18,6 +18,9 @@ t    = das3.datetime(ds.coords.time.center.values);
 sDim = ds.data.ts2_l2_mag_16sps_fac_deltab;
 
 plot(t, sDim.center.values)
+h(1).Color = 'r'; % x
+h(2).Color = 'g'; % y
+h(3).Color = 'b'; % z
 grid on
 legend(sDim.center.comps)
 ylabel(sprintf('%s (%s)', das3.prop(sDim, 'label'), sDim.center.units), 'Interpreter', 'none')
